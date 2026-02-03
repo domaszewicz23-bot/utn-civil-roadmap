@@ -19,7 +19,7 @@ Roadmap interactivo para estudiantes de Ingeniería Civil de la Universidad Tecn
 
 ## 📦 Instalación
 
-```bash
+\`\`\`bash
 # Instalar dependencias
 npm install
 
@@ -28,7 +28,7 @@ npm run dev
 
 # Compilar para producción
 npm run build
-```
+\`\`\`
 
 ## 🌐 Deploy
 

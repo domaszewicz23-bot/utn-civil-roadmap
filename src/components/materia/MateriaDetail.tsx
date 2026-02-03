@@ -1,7 +1,7 @@
 import React from 'react';
-import { Materia } from '../types';
-import { useProgressStore } from '../store/useProgressStore';
-import materiasData from '../data/materias.json';
+import { Materia } from '../../types';
+import { useProgressStore } from '../../store/useProgressStore';
+import materiasData from '../../data/materias.json';
 
 interface Props {
   materia: Materia;

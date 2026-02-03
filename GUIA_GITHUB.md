@@ -23,15 +23,15 @@
 
 ### Mac:
 Abre la Terminal y ejecuta:
-```bash
+\`\`\`bash
 xcode-select --install
-```
+\`\`\`
 
 ### Linux (Ubuntu/Debian):
-```bash
+\`\`\`bash
 sudo apt-get update
 sudo apt-get install git
-```
+\`\`\`
 
 ---
 
@@ -39,16 +39,16 @@ sudo apt-get install git
 
 Abre la **Terminal** (Mac/Linux) o **Git Bash** (Windows) y ejecuta:
 
-```bash
+\`\`\`bash
 git config --global user.name "Tu Nombre"
 git config --global user.email "tu-email@ejemplo.com"
-```
+\`\`\`
 
 **Ejemplo:**
-```bash
+\`\`\`bash
 git config --global user.name "Juan Pérez"
 git config --global user.email "juanperez@gmail.com"
-```
+\`\`\`
 
 ---
 
@@ -84,7 +84,7 @@ Necesitas descargarlo a tu computadora:
 
 Abre la terminal en la carpeta del proyecto y ejecuta:
 
-```bash
+\`\`\`bash
 # Ve a la carpeta del proyecto
 cd /ruta/a/tu/proyecto/utn-civil-roadmap
 
@@ -96,7 +96,7 @@ git add .
 
 # Crea tu primer commit
 git commit -m "Primer commit: proyecto inicial"
-```
+\`\`\`
 
 ---
 
@@ -107,14 +107,14 @@ Ejemplo: `https://github.com/tuusuario/utn-civil-roadmap.git`
 
 Ejecuta en la terminal:
 
-```bash
+\`\`\`bash
 # Conecta tu repositorio local con GitHub
 git remote add origin https://github.com/TUUSUARIO/utn-civil-roadmap.git
 
 # Sube el código
 git branch -M main
 git push -u origin main
-```
+\`\`\`
 
 **Te pedirá usuario y contraseña de GitHub:**
 - Username: tu nombre de usuario
@@ -169,7 +169,7 @@ Tu proyecto ahora está:
 
 ## Comandos Git útiles para el futuro 📝
 
-```bash
+\`\`\`bash
 # Ver estado de archivos
 git status
 
@@ -187,7 +187,7 @@ git pull
 
 # Ver historial
 git log
-```
+\`\`\`
 
 ---
 

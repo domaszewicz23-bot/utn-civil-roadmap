@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Materia } from '../types';
+import { Materia } from '../../types';
 import { MateriaNode } from './MateriaNode';
 import { MateriaDetail } from '../materia/MateriaDetail';
-import { useProgressStore } from '../store/useProgressStore';
-import materiasData from '../data/materias.json';
+import { useProgressStore } from '../../store/useProgressStore';
+import materiasData from '../../data/materias.json';
 
 export const RoadmapView: React.FC = () => {
   const [selectedMateria, setSelectedMateria] = useState<Materia | null>(null);
